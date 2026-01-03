@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  video-downloader:
+    build: .
+    container_name: video-downloader
+    ports:
+      - "4830:4830"
+    restart: unless-stopped
